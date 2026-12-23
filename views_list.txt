@@ -1,0 +1,14 @@
+﻿C:\laragon\www\project_web-apk\resources\views\login.blade.php
+C:\laragon\www\project_web-apk\resources\views\profile.blade.php
+C:\laragon\www\project_web-apk\resources\views\register.blade.php
+C:\laragon\www\project_web-apk\resources\views\splash.blade.php
+C:\laragon\www\project_web-apk\resources\views\welcome.blade.php
+C:\laragon\www\project_web-apk\resources\views\admin\users.blade.php
+C:\laragon\www\project_web-apk\resources\views\counseling\counselor.blade.php
+C:\laragon\www\project_web-apk\resources\views\counseling\student.blade.php
+C:\laragon\www\project_web-apk\resources\views\dashboard\admin.blade.php
+C:\laragon\www\project_web-apk\resources\views\dashboard\counselor.blade.php
+C:\laragon\www\project_web-apk\resources\views\dashboard\student.blade.php
+C:\laragon\www\project_web-apk\resources\views\emails\new_request.blade.php
+C:\laragon\www\project_web-apk\resources\views\emails\reply.blade.php
+C:\laragon\www\project_web-apk\resources\views\layouts\app.blade.php
